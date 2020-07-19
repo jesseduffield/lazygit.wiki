@@ -1,5 +1,3 @@
-# Integration with [neovim](https://github.com/neovim/neovim/)
-
 [**kdheepak/lazygit.nvim**](https://github.com/kdheepak/lazygit.nvim)
 
 This plugin lets you use lazygit in a floating window inside neovim.
