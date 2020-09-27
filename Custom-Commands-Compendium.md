@@ -7,7 +7,7 @@ If you want to know how to implement your own custom commands see [here](https:/
 ```
 customCommands:
   - key: '<c-p>'
-    command: "git push origin HEAD:refs/for/{{.CheckedOutBranch}}"
+    command: "git push origin HEAD:refs/for/{{.CheckedOutBranch.Name}}"
     context: 'global'
     loadingText: 'pushing'
 ```
