@@ -11,3 +11,16 @@ customCommands:
     context: 'global'
     loadingText: 'pushing'
 ```
+
+## Pushing to a specific remote branch
+
+```
+customCommands:
+  - key: '<c-p>'
+    context: 'global'
+    loadingText: 'pushing'
+    prompts:
+      - type: 'input'
+        title: 'which branch do you want to push to?'
+    command: "git push origin {{index .PromptResponses 0}}"
+```
