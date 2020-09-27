@@ -24,3 +24,16 @@ customCommands:
         title: 'which branch do you want to push to?'
     command: "git push origin {{index .PromptResponses 0}}"
 ```
+## Creating an annotated tag
+
+```
+  - key : 'N'
+    description: 'create annotated tag'
+    command: "git tag -a {{index .PromptResponses 0}} -m \"{{index .PromptResponses 1}}\""
+    context: 'tags'
+    prompts:
+      - type: 'input'
+        title: 'Annotated tag name:'
+      - type: 'input'
+        title: 'Annotated tag message:'
+```
