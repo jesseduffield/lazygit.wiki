@@ -37,3 +37,15 @@ customCommands:
       - type: 'input'
         title: 'Annotated tag message:'
 ```
+
+## Open GitHub Pull Request
+
+```
+customCommands:
+  - key: "<c-r>"
+    command: "gh pr create --fill --web"
+    context: "global"
+    loadingText: "Creating pull request on GitHub"
+```
+
+This can be customized to fit your needs. Run `gh pr create --help` to see what flags are available.
