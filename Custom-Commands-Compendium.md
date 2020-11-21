@@ -48,6 +48,8 @@ customCommands:
     loadingText: "Creating pull request on GitHub"
 ```
 
+This can be customized to fit your needs. Run `gh pr create --help` to see what flags are available.
+
 ## Checkout branch via Github Pull Request id
 
 ```
@@ -60,5 +62,3 @@ customCommands:
     context: "localBranches"
     loadingText: "checking out PR"
 ```
-
-This can be customized to fit your needs. Run `gh pr create --help` to see what flags are available.
