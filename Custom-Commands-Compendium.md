@@ -66,6 +66,7 @@ customCommands:
 ## Opening git mergetool
 
 ```yml
+customCommands:
   - key: "M"
     command: "git mergetool {{ .SelectedFile.Name }}"
     context: "files"
