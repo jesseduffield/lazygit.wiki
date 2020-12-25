@@ -73,3 +73,14 @@ customCommands:
     loadingText: "opening git mergetool"
     subprocess: true
 ```
+
+## Pruning deleted remote branches
+
+```yml
+customCommands:
+    - key: "<c-p>"
+      command: "git remote prune {{.SelectedRemote.Name}}"
+      context: "remotes"
+      loadingText: "Pruning..."
+      description: "prune deleted remote branches"
+```
