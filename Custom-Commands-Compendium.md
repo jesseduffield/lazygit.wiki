@@ -78,9 +78,20 @@ customCommands:
 
 ```yml
 customCommands:
-    - key: "<c-p>"
-      command: "git remote prune {{.SelectedRemote.Name}}"
-      context: "remotes"
-      loadingText: "Pruning..."
-      description: "prune deleted remote branches"
+  - key: "<c-p>"
+    command: "git remote prune {{.SelectedRemote.Name}}"
+    context: "remotes"
+    loadingText: "Pruning..."
+    description: "prune deleted remote branches"
+```
+
+## committing via Commitizen (git cz)
+
+```yml
+customCommands:
+  - key: "C"
+    command: "git cz"
+    context: "files"
+    loadingText: "opening commitizen commit tool"
+    subprocess: true
 ```
