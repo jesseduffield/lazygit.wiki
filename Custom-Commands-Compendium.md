@@ -95,3 +95,30 @@ customCommands:
     loadingText: "opening commitizen commit tool"
     subprocess: true
 ```
+
+## Searching the repo's history for a word appearing in a specified subtree
+
+```yml
+customCommands:
+  - key : 's'
+    description: 'Search the whole history (From a ref and down) for an expression in a file'
+    command: "git checkout {{index .PromptResponses 3}}"
+    context: 'commits'
+    prompts:
+      - type: 'input'
+        title: 'Search word:'
+      - type: 'input'
+        title: 'File/Subtree:'
+      - type: 'input'
+        title: 'Ref:'
+        initialValue: "{{index .CheckedOutBranch.Name }}"
+      - type: 'menuFromCommand'
+        title: 'Commits:'
+        command: "git log --oneline {{index .PromptResponses 2}} -S'{{index .PromptResponses 0}}' --all -- {{index .PromptResponses 1}}"
+        filter: '(?P<commit_id>[0-9a-zA-Z]+) .*'
+        format: '{{ .commit_id }}'
+```
+Example Usage on lazygit repo:
+ - Search word: `lazygit`
+ - Subtree/File: `**/commits.go`
+ - Ref: `master`
