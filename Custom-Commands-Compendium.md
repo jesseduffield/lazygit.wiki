@@ -98,6 +98,8 @@ customCommands:
 
 ## Searching the repo's history for a word appearing in a specified subtree
 
+> You need to build lazygit from master branch for this to work!
+
 ```yml
 customCommands:
   - key : '<c-a>' # Out of sane keybindings in commits context :(
