@@ -179,8 +179,7 @@ customCommands:
     subprocess: true
 ```
 
-## Commands to integrate [tig](https://jonas.github.io/tig/)
-to enable fast access to "blame" and "browse files at revision" features from within lazygit
+## "Blame" and "Browse files at revision" via [tig](https://jonas.github.io/tig/)
 ```yml
 customCommands:
   - key: b
