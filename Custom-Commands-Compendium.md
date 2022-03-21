@@ -122,6 +122,12 @@ customCommands:
         labelFormat: '{{ .commit_id | green | bold }} - {{ .commit_msg | yellow }}'
 ```
 
+Example Usage on lazygit repo:
+ - Search word: `lazygit`
+ - Subtree/File: `**/commits.go`
+ - Ref: `master`
+Note also that color functions are supported in `labelFormat`
+
 ## Fetch a remote branch as a new local branch
 
 ```yml
@@ -219,9 +225,3 @@ customCommands:
     description: tig branch (`t` again to browse files at revision)
     subprocess: yes
 ```
-
-Example Usage on lazygit repo:
- - Search word: `lazygit`
- - Subtree/File: `**/commits.go`
- - Ref: `master`
-Note also that color functions are supported in `labelFormat`
