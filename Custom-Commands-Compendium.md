@@ -250,3 +250,15 @@ customCommands:
     description: tig file (history of commits affecting file)
     subprocess: yes
 ```
+
+## Extract diff into index
+
+This requires some explanation: say you've got a PR that has merged in master a few times and so it's a bit of a mess to follow the changes, but there's actually not that many lines changed in total. In that case, you probably just want to take the actual changes and put them in a single commit on top of the head of the master branch.
+
+```yml
+customCommands:
+  - key: 'D'
+    command: git diff {{.SelectedLocalBranch.Name}} > /tmp/lazygit.patch && git reset --hard {{.SelectedLocalBranch.Name}} && git apply /tmp/lazygit.patch 
+    context: localBranches
+    description: Extract diff into index
+```
