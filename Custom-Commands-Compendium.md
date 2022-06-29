@@ -262,3 +262,13 @@ customCommands:
     context: localBranches
     description: Extract diff into index
 ```
+
+## Add empty commit
+
+```yml
+  - key: 'E'
+    description: 'Add empty commit'
+    context: 'commits'
+    command: 'git commit --allow-empty -m "empty commit"'
+    loadingText: 'Committing empty commit...'
+```
