@@ -120,12 +120,13 @@ customCommands:
     description: "prune local branches that have been merged to master"
 ```
 
-## committing via Commitizen (git cz)
+## committing via [Commitizen](https://commitizen-tools.github.io/commitizen/) (`cz c`)
 
 ```yml
 customCommands:
   - key: "C"
-    command: "git cz"
+    command: "git cz c"
+    description: "commit with commitizen"
     context: "files"
     loadingText: "opening commitizen commit tool"
     subprocess: true
