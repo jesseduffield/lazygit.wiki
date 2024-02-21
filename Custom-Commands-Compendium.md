@@ -141,7 +141,7 @@ customCommands:
 ```yml
 customCommands:
   - key: "b"
-    command: "git branch --merged master | grep -v '^[ *]*master$' | xargs git branch -d"
+    command: "git branch --merged master | grep -v '^[ *]*master$' | xargs -r git branch -d"
     context: "localBranches"
     loadingText: "Pruning..."
     description: "prune local branches that have been merged to master"
