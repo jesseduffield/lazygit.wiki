@@ -344,7 +344,7 @@ customCommands:
 ## Pull from specific remote
 
 ```yml
-  - key: '<c-h>'
+  - key: '<c-p>'
     description: "Pull from a specific remote repository"
     context: 'files'
     loadingText: 'Pulling ...'
