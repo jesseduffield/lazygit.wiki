@@ -499,7 +499,7 @@ customCommands:
 
 ## Add Gitmojis to commit description
 
-When you want to be able to select an emoji just like with gitmoji but within lazygit (require gitmoji installed)
+When you want to be able to select an emoji just like with gitmoji-cli but within lazygit (require gitmoji-cli installed)
 
 ```yaml
 customCommands:
