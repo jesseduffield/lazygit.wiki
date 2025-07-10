@@ -78,18 +78,6 @@ customCommands:
     stream: yes
 ```
 
-## Open GitHub Pull Request
-
-```yml
-customCommands:
-  - key: "<c-r>"
-    command: "gh pr create --fill --web"
-    context: "global"
-    loadingText: "Creating pull request on GitHub"
-```
-
-This can be customized to fit your needs. Run `gh pr create --help` to see what flags are available.
-
 ## Open Existing GitLab Pull Request in Browser
 
 ```yml
