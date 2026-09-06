@@ -556,3 +556,24 @@ customCommands:
       title: 'Enter the commit title: '
       type: input
 ```
+
+## Code review in terminal via [tuicr](https://github.com/agavra/tuicr)
+
+```yaml
+customCommands:
+  - key: 'R'
+    command: 'tuicr -w'
+    context: files
+    description: review uncommitted changes in tuicr
+    output: terminal
+  - key: 'R'
+    command: 'tuicr -r {{.SelectedCommitRange.From}}^..{{.SelectedCommitRange.To}}'
+    context: commits
+    description: review selected commits in tuicr
+    output: terminal
+  - key: 'R'
+    command: 'tuicr -r {{.SelectedCommitRange.From}}^..{{.SelectedCommitRange.To}}'
+    context: subCommits
+    description: review selected commits in tuicr
+    output: terminal
+```
